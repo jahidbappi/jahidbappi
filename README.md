@@ -85,6 +85,7 @@
 | 🏍️ **MotoHub BD** · client | Maintain the website and deploy updates | Vercel | [Live](https://motohub-bd.vercel.app/) |
 | [🚀 VibeFlow](https://github.com/jahidbappi/VibeFlow) | React interfaces and Node.js APIs for software listings and catalog management | React, Node.js | [Live](https://vibeflow.tech) |
 | [✉️ SMS Spam Classification](https://github.com/jahidbappi/sms-spam-classification) | Team NLP study comparing 14 model configurations with macro-F1 | Python, scikit-learn | [Repo](https://github.com/jahidbappi/sms-spam-classification) |
+| [🧪 TalentBridge Tests](https://github.com/jahidbappi/talentbridge-selenium-tests) | Automated 15 job-portal test cases with Python and Selenium; documented a reproducible search defect | Python, Selenium | [Repo](https://github.com/jahidbappi/talentbridge-selenium-tests) |
 | [🔥 Kiln](https://github.com/jahidbappi/kiln-ml) | Personal ML benchmark platform for sklearn, Keras and YOLO models | Python, Next.js | [Live](https://kiln-ml.vercel.app) |
 | [👁️ Iris](https://github.com/jahidbappi/iris) | Personal real-time voice + vision AI studio with local Ollama models | Next.js, Ollama | [Live](https://iris-puce.vercel.app) |
 | [🌐 Portfolio](https://github.com/jahidbappi/portfolio) | My portfolio site | Next.js, Tailwind CSS | [Live](https://jahidbappi.vercel.app) |
