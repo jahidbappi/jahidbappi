@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Jahid Bappi 👋</h1>
-<h3 align="center">Full Stack Software Developer</h3>
+<h3 align="center">Full-Stack Developer · Lead Developer at Vibeflow Tech</h3>
 
 <p align="center">
   <a href="https://jahidbappi.vercel.app">
@@ -21,68 +21,73 @@
 ---
 
 
-## 🛠️ Tech Stack
+## 👨‍💻 About Me
 
-### 🔧 Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+- 🚀 **Lead Developer at [Vibeflow Tech](https://vibeflow.tech)** (since June 2026). I co-developed [AgentDeck](https://vibeflow.tech/agentdeck), a workspace for managing AI coding agents, and presented it at the Bangladesh AI Business Summit 2026.
+- 🌐 **Client web work:** I contribute to [Dhaka Wholesale](https://dhakawholesale.com/)'s Next.js storefront and NestJS API, and maintain [MotoHub BD](https://motohub-bd.vercel.app/).
+- 📱 **Mobile:** since July 2025, my team and I have built and maintained **100+ Android apps and games** on Google Play. I also build React Native / Expo apps and iOS games.
+- 📄 **Research:** co-author of a leakage-aware fraud-detection paper accepted at **ICRPSET 2026**.
+- 🎓 B.Sc. in CSE at AIUB, graduating Spring 2027. UI is my strongest area.
 
-### 🗃️ Databases & ORMs
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=flat&logo=dotnet&logoColor=white)
-
-### 🤖 AI/ML & Data Science
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-
-### 🌐 Web Development
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-
-### 🛠️ DevOps & Cloud
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-
-### 🔌 Other Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-161B22?style=flat&logo=cursor&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-1575F9?style=flat&logo=xcode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat&logo=android-studio&logoColor=white)
 ---
 
+## 🛠️ Tech Stack
 
-## 🚀 Featured Projects
+### 🌐 Web & Backend
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+
+### 📱 Mobile
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=flat&logo=apple&logoColor=white)
+![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat&logo=googleplay&logoColor=white)
+
+### 🤖 AI & Data
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat)
+![LLMs](https://img.shields.io/badge/LLMs-6E56CF?style=flat)
+
+### 🔌 Testing & Tools
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat&logo=odoo&logoColor=white)
+![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat&logo=trello&logoColor=white)
+
+---
+
+## 🚀 Featured Work
 
 <div align="center">
 
-| Project | Description | Tech Stack | Demo |
-|---------|-------------|------------|------|
-| [👁️ Iris](https://github.com/jahidbappi/iris) | Real-time multimodal AI studio — Demo + **Ollama** local OSS (`llama3.1:8b`, LLaVA) | Next.js, Ollama, Web Speech API | [Live](https://iris-puce.vercel.app) |
-| [🧩 Mosaic](https://github.com/jahidbappi/mosaic-rag) | RAG eval harness — **SciFact hybrid MRR 76.7%** vs BM25 73.5% (MiniLM, n=50) | Python, BGE/MiniLM, MS MARCO xenc | [Benchmarks](https://mosaic-rag.vercel.app/benchmarks) |
-| [🔥 Kiln](https://github.com/jahidbappi/kiln-ml) | ML/CV benchmark platform — forge every algorithm on real data (sklearn, Keras, YOLO) | Python, scikit-learn, Keras, YOLO | [Live](https://kiln-ml.vercel.app) |
-| [🌐 Portfolio](https://github.com/jahidbappi/portfolio) | Personal portfolio with live GitHub integration | HTML, CSS, JavaScript | [Live](https://jahidbappi.vercel.app) |
-| [🚀 VibeFlow](https://github.com/jahidbappi/VibeFlow) | Modern software selling platform | React, Node.js | [Live](https://vibe-flow.vercel.app) |
-| [🤖 code-reviewer-ai](https://github.com/jahidbappi/code-reviewer-ai) | AI-powered instant code review tool | TypeScript, AI | [Code](https://github.com/jahidbappi/code-reviewer-ai) |
-| [🎓 Web Technologies Project](https://github.com/jahidbappi/Web-Technologies-Project_Group-08) | Final term full-stack web project | PHP, JavaScript | [Code](https://github.com/jahidbappi/Web-Technologies-Project_Group-08) |
+| Project | What I did | Tech | Link |
+|---------|------------|------|------|
+| 🛰️ **AgentDeck** · Vibeflow Tech | Co-developed a workspace for managing AI coding agents: interface, AI usage features, notes, multi-account collaboration, phone remote control | React, Node.js | [Live](https://vibeflow.tech/agentdeck) |
+| [📄 Fraud Detection Paper](https://github.com/jahidbappi/leakage-aware-credit-card-fraud-detection) | Co-author, ICRPSET 2026. Model selection and methodology; chronological evaluation on 555,719 held-out test transactions | Python, LightGBM, XGBoost | [Repo](https://github.com/jahidbappi/leakage-aware-credit-card-fraud-detection) |
+| 🛒 **Dhaka Wholesale** · client | Next.js storefront and NestJS REST API: search, categories, product pages, cart | Next.js, NestJS | [Live](https://dhakawholesale.com/) |
+| 🏍️ **MotoHub BD** · client | Maintain the website and deploy updates | Vercel | [Live](https://motohub-bd.vercel.app/) |
+| [🚀 VibeFlow](https://github.com/jahidbappi/VibeFlow) | React interfaces and Node.js APIs for software listings and catalog management | React, Node.js | [Live](https://vibeflow.tech) |
+| [✉️ SMS Spam Classification](https://github.com/jahidbappi/sms-spam-classification) | Team NLP study comparing 14 model configurations with macro-F1 | Python, scikit-learn | [Repo](https://github.com/jahidbappi/sms-spam-classification) |
+| [🔥 Kiln](https://github.com/jahidbappi/kiln-ml) | Personal ML benchmark platform for sklearn, Keras and YOLO models | Python, Next.js | [Live](https://kiln-ml.vercel.app) |
+| [👁️ Iris](https://github.com/jahidbappi/iris) | Personal real-time voice + vision AI studio with local Ollama models | Next.js, Ollama | [Live](https://iris-puce.vercel.app) |
+| [🌐 Portfolio](https://github.com/jahidbappi/portfolio) | My portfolio site | Next.js, Tailwind CSS | [Live](https://jahidbappi.vercel.app) |
 
 </div>
 
@@ -123,13 +128,13 @@
 
 ---
 
-## 🎯 Currently Focusing On
+## 🎯 Right Now
 
 <div align="center">
 
-![PyTorch](https://img.shields.io/badge/Learning-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![AWS](https://img.shields.io/badge/Certifying-AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Microservices](https://img.shields.io/badge/Exploring-Microservices-1890FF?style=for-the-badge)
+![Building](https://img.shields.io/badge/Building-AgentDeck-6366F1?style=for-the-badge)
+![Graduating](https://img.shields.io/badge/Graduating-Spring_2027-0A66C2?style=for-the-badge)
+![Open to](https://img.shields.io/badge/Open_to-Full--time_roles-2EA44F?style=for-the-badge)
 
 </div>
 
