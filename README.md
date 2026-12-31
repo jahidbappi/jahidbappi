@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Jahid Bappi 👋</h1>
-<h3 align="center">Full-Stack Developer · Lead Developer at Vibeflow Tech</h3>
+<h3 align="center">Full-Stack Developer · Entrepreneur · AI/ML Engineer</h3>
 
 <p align="center">
   <a href="https://jahidbappi.vercel.app">
